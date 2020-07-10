@@ -1,1 +1,1 @@
-This page intentionally kept blank.
+The official SRB2 Wiki is at [wiki.srb2.org](https://wiki.srb2.org) 
